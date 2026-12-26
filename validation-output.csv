@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid schema and values pass route check (T01 OK),Valid schema and values passed route check (T01 OK),Pass,architecture-diagram.png T01 OK check
+T02,Missing or empty input,Flag missing/empty field without silent replacement (T02 Missing),Missing/empty field flagged for review (T02 Missing),Fail,architecture-diagram.png T02 Missing check
+T03,Constraint violation,Block or hold limit violation without silent edit (T03 Limit Hit),Constraint violation held for review (T03 Limit Hit),Fail,architecture-diagram.png T03 Limit Hit check
